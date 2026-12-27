@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Private, temporary or internal areas — no SEO value, must not be indexed.
+Disallow: /admin
+Disallow: /api/
+Disallow: /room/
+Disallow: /receive
+Disallow: /pair
+
+Sitemap: https://sharedrop-io.online/sitemap.xml

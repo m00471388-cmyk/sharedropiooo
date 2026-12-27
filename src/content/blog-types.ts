@@ -1,0 +1,20 @@
+export type BlogPost = {
+  slug: string;
+  title: string;
+  metaTitle: string;
+  description: string;
+  date: string;
+  updatedDate?: string;
+  readMinutes: number;
+  category: string;
+  tags?: string[];
+  author?: string;
+  featuredImage?: string;
+  ogImage?: string;
+  canonical?: string;
+  language?: string;
+  shortAnswer: string;
+  sections: { h2: string; body?: string[]; list?: string[] }[];
+  faq: { q: string; a: string }[];
+  relatedSlugs?: string[];
+};

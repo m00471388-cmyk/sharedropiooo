@@ -3,6 +3,6 @@
   "compatibility_date": "2026-09-01",
   "compatibility_flags": ["nodejs_compat"],
   "observability": { "enabled": true },
-  "d1_databases": [{ "binding": "DB", "database_name": "sharedrop", "database_id": "PASTE-YOUR-ID-HERE" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "sharedrop", "database_id": "4d5904f3-2ef4-485e-8687-41d053013cfd" }],
   "r2_buckets": [{ "binding": "FILES", "bucket_name": "sharedrop-files" }]
 }
